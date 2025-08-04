@@ -1,0 +1,50 @@
+{
+  "name": "tic-tac-toe-minimax",
+  "version": "1.0.0",
+  "description": "A Tic-Tac-Toe game implementation using Game Theory and Minimax algorithm",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000",
+    "dev": "live-server --port=8000",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests configured yet'",
+    "lint": "echo 'No linter configured yet'",
+    "deploy": "echo 'Deploy to GitHub Pages or your preferred hosting service'"
+  },
+  "keywords": [
+    "tic-tac-toe",
+    "minimax",
+    "game-theory",
+    "ai",
+    "javascript",
+    "html5",
+    "css3",
+    "persian",
+    "rtl",
+    "responsive",
+    "localstorage"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tic-tac-toe-minimax.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tic-tac-toe-minimax/issues"
+  },
+  "homepage": "https://github.com/yourusername/tic-tac-toe-minimax#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 

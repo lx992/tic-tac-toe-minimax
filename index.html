@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بازی دوز - Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-gamepad"></i> بازی دوز</h1>
+            <p class="subtitle">Tic Tac Toe with AI using Minimax Algorithm</p>
+        </header>
+
+        <div class="game-info">
+            <div class="status" id="status">شما شروع می‌کنید (X)</div>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="player">شما</span>
+                    <span class="score" id="player-score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="player">AI</span>
+                    <span class="score" id="ai-score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="player">مساوی</span>
+                    <span class="score" id="tie-score">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="controls">
+            <button id="new-game" class="btn btn-primary">
+                <i class="fas fa-plus"></i> بازی جدید
+            </button>
+            <button id="reset-scores" class="btn btn-secondary">
+                <i class="fas fa-undo"></i> ریست امتیازات
+            </button>
+        </div>
+
+        <div class="difficulty-selector">
+            <label for="difficulty">سطح دشواری:</label>
+            <select id="difficulty" class="difficulty-select">
+                <option value="easy">آسان</option>
+                <option value="medium" selected>متوسط</option>
+                <option value="hard">سخت</option>
+            </select>
+        </div>
+
+        <div class="algorithm-info">
+            <h3><i class="fas fa-brain"></i> درباره الگوریتم Minimax</h3>
+            <p>
+                این بازی از الگوریتم Minimax استفاده می‌کند که یک تکنیک در نظریه بازی‌ها است.
+                AI تمام حرکات ممکن را بررسی کرده و بهترین حرکت را انتخاب می‌کند.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
